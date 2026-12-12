@@ -7,9 +7,9 @@ on:
   pull_request:
     branches: [development]
   workflow_dispatch:
-  schedule:
+  #schedule:
     # Weekly rebuild to get latest base image updates
-    - cron: '0 2 * * 1'
+    #- cron: '0 2 * * 1'
 
 env:
   IMAGE_NAME: exploitit/php-8.5-fpm-alpine
